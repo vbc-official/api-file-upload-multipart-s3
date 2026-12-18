@@ -1,0 +1,17 @@
+{
+  "name": "api-file-upload-multipart-s3",
+  "displayName": "Direct-to-Object-Storage Presigned Uploads and Multipart Streaming (Tải tệp Trực tiếp lên Object Storage với Presigned URLs và Multipart)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-file-upload-multipart-s3",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Direct-to-Object-Storage Presigned Uploads and Multipart Streaming | Tải tệp Trực tiếp lên Object Storage với Presigned URLs và Multipart - Kiến trúc luồng tải tệp mở rộng cao bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-file-upload-multipart-s3 (Tải tệp Trực tiếp lên Object Storage với Presigned URLs và Multipart) to my current task",
+    "Validate inputs and checklist for api-file-upload-multipart-s3"
+  ]
+}
